@@ -72,16 +72,10 @@ Welcome to the **HealthCare Appointment Booking System**! 🚀 This enhanced web
 ![image](https://github.com/user-attachments/assets/11b594e9-1d81-400e-951b-e961d0a2cdb4)
 ![image](https://github.com/user-attachments/assets/3012e763-b3dc-4874-bec9-e3a1c6064993)
 
-
-
-## Video link
-https://drive.google.com/file/d/1_E1iT1RCIgp8PTobObhR3pezKQveVS3Z/view?usp=sharing
-
-
-
 ---
 
 ✨ **Thank you for using the HealthCare Ecosystem System!** ✨  
 Let's build a healthier world, one appointment at a time! 💙
 
 ---
+
